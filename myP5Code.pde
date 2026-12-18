@@ -12,9 +12,14 @@ void draw(){
 
   //💡⬇️⬇️⬇️💡 Your Code For This Project Goes Here
   
-
+  //bodytea
+  fill(240, 210, 37)
+ellipse(200, 170, 250, 320);
   
-
+//eyesrthewindowtothesoul
+  fill(255,255,255)
+ellipse(150, 110, 100, 100)
+ellipse(250, 110, 100, 100)
 }
 
 //🟡Extra FUN Features Ms. Hall Added
